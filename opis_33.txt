@@ -1,0 +1,9 @@
+Projekt 33
+Układ: belka utwierdzona obustronnie, obciążenie ciągłe na górnej powierzchni
+Wymiary: L = 200 mm (x), B = 12 mm (y), H = 12 mm (z)
+Materiał: aluminium 6061 (E = 70000 MPa, ν = 0.33, granica plastyczności ok. 240 MPa)
+Obciążenie: F = 2000 N (łącznie, rozłożone)
+Utwierdzenie: ściany x = 0 i x = L
+Kolor: naprężenie zredukowane von Misesa σ_vm [MPa], zakres w legenda_33.png
+Plik odkształcony: przemieszczenia powiększone ×50
+Jednostki w plikach .ply: milimetry (w Blenderze skala 0.001)
